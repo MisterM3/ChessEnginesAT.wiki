@@ -1,4 +1,7 @@
 # Chess AI Comparison Test
+<p align="center">
+  <img src="https://github.com/MisterM3/ChessEnginesAT/assets/96468487/37ae09d2-e4b3-4d24-8a79-feae373d6259" alt="animated" />
+</p>
 
 ## Brief Description:
 AI (Artificial Intelligence) is used for a lot of different games, and for a lot of reasons, from path finding, to finding the best move to make on a chess board. This project looks at AI in the latter, making various AI’s to play against each other in chess. 
